@@ -1,5 +1,10 @@
 # SlimC Analyzer – Actividad Integradora Final
 
+Integrantes:
+Kimberly Suarez.
+Pedro Jimenez.
+Montserrat Sanchez.
+
 Front-end de un compilador ligero para un subconjunto de C (análisis léxico,
 sintáctico y semántico) construido con **Flex** y **Bison**.
 
